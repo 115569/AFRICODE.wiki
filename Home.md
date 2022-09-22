@@ -1,0 +1,1 @@
+https://www.google.com/search?q=silhouette+africa+map+outline&tbm=isch&hl=en&client=ms-android-samsung-gj-rev1&prmd=ismvn&sa=X&ved=2ahUKEwjMm_ODwKj6AhVLwYUKHVvWALsQrNwCKAB6BQgBELQC&biw=412&bih=818#imgrc=oXHFhAj8TvUj_M
